@@ -1,0 +1,18 @@
+BLENDER_VERSION 4.2.9 LTS
+OBJECT_COUNT 78
+COLLECTION Guitar_Body 8
+COLLECTION Guitar_Neck 14
+COLLECTION Hardware 41
+COLLECTION Scene_Lighting 5
+COLLECTION Stand 10
+OBJECT Body_SpruceTop type MESH modifiers [('SOLIDIFY', ''), ('BEVEL', ''), ('BOOLEAN', '')] dims_m [0.406, 0.004, 0.51]
+OBJECT Body_BackAndSides type MESH modifiers [('SOLIDIFY', ''), ('BEVEL', ''), ('BOOLEAN', '')] dims_m [0.406, 0.106, 0.51]
+OBJECT Frets_Array type MESH modifiers [('ARRAY', 20)] dims_m [0.052, 0.002, 0.446]
+OBJECT Fretboard type MESH modifiers [('BEVEL', '')] dims_m [0.058, 0.007, 0.48]
+OBJECT Bridge type MESH modifiers [('BEVEL', '')] dims_m [0.152, 0.01, 0.03]
+OBJECT String_1 type CURVE modifiers [] dims_m [0.012, 0.005, 0.801]
+OBJECT Cutter_Soundhole type MESH modifiers [] dims_m [0.1, 0.1, 0.05]
+SOUNDHOLE_DIAMETER_M 0.1
+MATERIAL_COUNT 14
+EXTERNAL_IMAGE_FILEPATHS []
+TEXT_BLOCKS ['README_GT说明']
